@@ -1,2 +1,2 @@
 # myrepo
-my second repo
+my second repos
